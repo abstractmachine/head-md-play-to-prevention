@@ -12,3 +12,10 @@ At each time slot a group (top header) will test their prototype with the group 
 |14:40|-|Without a Trace|Pierre|-|Transferé|
 |15:00|St Christophe|-|Echo|Pierre|-|
 |15:20|-|Marked|-|Transferé|Pierre|
+
+## Game Loop / Diagram
+
+Based on your paper prototype, create a diagram of your core game loop.
+
+We'll compare the various projects at 16h40.
+
