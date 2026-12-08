@@ -30,7 +30,7 @@ Art is "strangification" or "defamiliarization" of the world. Describe how your 
 <place-image-here>
 
 ## Screenshot
-Choose the "best", most "emtional", most "compelling", or most "significant" moment of your experience. One single image. Not two. One.
+Choose the "best", most "emotional", most "compelling", or most "significant" moment of your experience. One single image. Not two. One.
 
 Use all of the above ingredients to built that single screenshot.
 
